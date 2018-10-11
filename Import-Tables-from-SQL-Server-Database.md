@@ -6,7 +6,7 @@ Sample code:
 
 ```csharp
 var database = SqlServerDatabaseFactory
-                .ImportTables("server=(local);database=Store;integrated security=yes;", "Sales.Order", "Sales.OrderDetail");
+	.ImportTables("server=(local);database=Store;integrated security=yes;", "Sales.Order", "Sales.OrderDetail");
 ```
 
 ImportTables method for SqlServerDatabaseFactory class imports only specified tables.
